@@ -1,0 +1,11 @@
+------------------------------------ PROJECT DIRECTION ----------------------------
+- TOURNAMENTS
+-- SEASON
+--- DATABASE
+---- DATA ENCRYPTION
+----- MULTI-THREADING?
+
+
+----------------------------------- DOWN THE ROAD ---------------------------------
+------ SOAP API for cash handling
+------- WebRTC for messaging (live stream? videos over WebRTC)

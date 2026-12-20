@@ -1,0 +1,36 @@
+-------------------------------------------- LOGIC ------------------------------------------------------
+TODO:
+    Stats:
+        StatField:
+            - IMPLEMENT - TOURNAMENT_WIN, TOURNAMENT_LOSS, TOURNAMENT_TOTAL
+            - IMPLEMENT - LEAGUE_WIN, LEAGUE_LOSS, LEAGUE_TOTAL
+        StatService:
+            - Null team_id uniqueness on stat_entry (NULLS NOT DISTINCT)
+    Frame and Match:
+        - Add StatScope scope field
+        - Set scope when event is created (STANDALONE, TOURNAMENT, LEAGUE)
+        - Keep regular-match and tournament-match setup paths separate for now,
+                so each flow stays easy to follow; revisit shared setup only if it helps later.
+        - Match_Controller still has no exception handlers,
+                so the new "slot already has a frame" error would show as a 500 until you add handlers there.
+                A single @RestControllerAdvice would fix that everywhere.
+    Tournaments:
+        - Fix scaffoldKORounds list reuse so each KO round keeps its own fixtures
+        - Increment the KO round number for every round after round 0
+        - Tournament matches have no slots or frames, so they can’t be scored
+        - DTOs instead of entities in controllers
+        - Doubles tournaments get fixtures and slots,
+                but Match_Service only creates frames for singles and team matches,
+                so doubles can't be scored through slots yet.
+        - Team tournaments get slots, and you assign players per slot with the existing endpoints.
+        - Ties in standings break on wins, then name. There's no head-to-head or frame difference yet.
+
+-------------------------------------------- DATABASE ---------------------------------------------------
+TODO:
+    API:
+        - Wiring the frontend to the backend
+
+-------------------------------------------- COMMUNICATION ----------------------------------------------
+
+-------------------------------------------- UI ---------------------------------------------------------
+

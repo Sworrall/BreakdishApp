@@ -1,0 +1,21 @@
+IDEAS
+    - MVP
+	- Season simulation
+	- Stats analysis
+	- top player in the league
+	- best BD's
+	- Most wins
+	- Team MVP
+	- Dream Team (future Dev)
+
+General Performance section — Career/Global stats:
+    - Global MatchWinRateBar (all time / season)
+    - Global FrameWinRateBar (all time / season)
+    - Accolades / Achievements:
+        - 🏆 Highest match win streak
+        - 🏆 Highest frame win streak
+        - 🎱 Most BDs in a single match
+        - 🎱 Total career BDs
+        - Maybe total tournaments played / won?
+
+UI IDEAS
